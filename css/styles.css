@@ -1,0 +1,47 @@
+h3{
+    background-color: antiquewhite;
+    color: palevioletred;
+}
+
+
+
+.a{
+      color: blue;
+    font-size: medium;
+}
+
+.b{
+
+    color: brown;
+    background-color: aquamarine;
+    font-size: 80px;
+}
+.c{
+    color: black;
+    background-color: aliceblue;
+}
+
+#heading{
+    color: red;
+    font-size: 40px;
+    background-color: bisque;
+
+}
+
+#para1{
+    color: blue;
+    background-color: blanchedalmond;
+
+}
+
+.para2{
+   color: black;
+   background-color: rgb(241, 255, 240);
+
+}
+
+.para3{
+
+font-size: 80px;
+   background-color: rgb(241, 255, 240);
+}
