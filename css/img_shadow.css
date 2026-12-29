@@ -1,0 +1,14 @@
+.b_shadow{
+    width: 300px;
+    box-shadow: 8px 10px 20px green ;
+}
+
+.d_shadow{
+
+    width: 400px;
+    filter: drop-shadow(20px 20px 40px red);
+}
+.c_shadow{
+    width: 500px;
+    box-shadow: 8px 10px 20px rgb(216, 118, 32);
+}
