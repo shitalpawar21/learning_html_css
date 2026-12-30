@@ -1,0 +1,33 @@
+.f_family1{
+
+    font-family: cursive;
+
+}
+
+.f_family2{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.f_family3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    line-height: 26px;
+    color: red;
+    font-weight: 900;
+
+}
+.f_family4{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: green;
+}
+
+.f_family5{
+
+    font-family: monospace;
+    line-height: 30px;
+}
+.f_weight{
+    font-weight: 900;
+    font-size: 20px;
+    color: rebeccapurple;
+    font-style: italic;
+}
