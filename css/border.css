@@ -1,40 +1,40 @@
 .border1{
-    width: 700px;
+    width: 300px;
     border: 10px solid orange;
 }
 
 .border2{
-    width: 700px;
+    width: 300px;
     border: 10px dotted orange;
 }
 
 .border3{
-    width: 700px;
+    width: 300px;
     border: 10px dashed orange;
 }
 
 .border4{
-      width: 700px;
+      width: 300px;
     border: 10px double orange;
 }
 
 .border5{
-      width: 700px;
+      width: 300px;
     border: 10px inset orange;
 }
 
 .border6{
-      width: 700px;
+      width: 300px;
     border: 10px outset orange;
 }
 
 .border7{
-     width: 700px;
+     width: 300px;
     border: 10px groove orange;
 }
 
 .border8{
-     width: 700px;
+     width: 300px;
     border: 10px ridge orange;
 }
 
