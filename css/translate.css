@@ -1,0 +1,55 @@
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 10px;
+
+}
+
+.tbox{
+    height: 150px;
+    width: 250px;
+    background-color: plum;
+    border: 3px solid green;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    margin: 30px;
+    color: white;
+    transition: transform 5s ease-in;
+
+}
+
+.tbox1:hover{
+    transform: translate(125px, 125px);
+    background-color: blueviolet;
+}
+
+.tbox2:hover{
+    transform: translateX(125px);
+    background-color: blueviolet;
+}
+
+.tbox3:hover{
+    transform: translateY(400px);
+    background-color: blueviolet;
+}
+
+
+.tbox4:hover{
+    transform: rotate(360deg);
+    background-color: blueviolet;
+    
+}
+
+.tbox5:hover{
+    transform: skewY(360deg);
+     background-color: blueviolet;
+}
+
+.tbox6:hover{
+    transform: scale(-1.5);
+        background-color: blueviolet;
+}

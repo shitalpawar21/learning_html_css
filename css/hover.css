@@ -52,3 +52,35 @@ li{
     border-radius: 10px;
     margin-bottom: 5px;
 }
+
+li:nth-child(odd){
+    background-color:red ;
+    
+}
+
+li:nth-child(even){
+    background-color: blue;
+}
+
+li:first-child {
+    background-color: aquamarine;
+}
+
+li:nth-child(5) {
+    background-color: blueviolet;
+}
+
+P::first-letter {
+    color: blue;
+    font-size: 30px;
+}
+
+P::first-line{
+    color: rgb(36, 149, 36);
+    font-size: 30px;
+}
+
+::selection{
+    color: red;
+    background-color: yellow;
+}
